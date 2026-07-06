@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DGM — 90-Day Authority Growth Plan · Yoshizumi Insurance Agency</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@300;400;500;600&family=Barlow:wght@300;400;500&family=Cormorant+Garamond:ital,wght@1,300;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#080808;
+  --card:#111111;
+  --border:#1E1E1E;
+  --border-mid:#2A2A2A;
+  --copper:#BB725A;
+  --copper-light:#D4937D;
+  --copper-dark:#8A4F3B;
+  --white:#F5F3F0;
+  --muted:#777777;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--black);color:var(--white);font-family:'Barlow',sans-serif;
+  font-weight:300;line-height:1.7;overflow-x:hidden;position:relative;-webkit-font-smoothing:antialiased;}
+
+::selection{background:rgba(187,114,90,.3);color:#fff;}
+
+/* ── GRAIN ── */
+.grain{position:fixed;inset:0;pointer-events:none;z-index:9999;opacity:0.04;mix-blend-mode:overlay;}
+
+/* ── LAYOUT ── */
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(20px,5vw,64px);}
+section{padding:clamp(56px,9vw,120px) 0;position:relative;}
+
+/* ── TYPE ── */
+h1,h2,h3{font-family:'Bebas Neue',sans-serif;font-weight:400;letter-spacing:0.02em;line-height:0.98;}
+.eyebrow{font-family:'Barlow Condensed',sans-serif;font-weight:500;text-transform:uppercase;
+  letter-spacing:0.42em;font-size:clamp(0.62rem,1.3vw,0.74rem);color:var(--copper);
+  margin-bottom:clamp(18px,3vw,28px);display:flex;align-items:center;gap:14px;}
+.eyebrow::before{content:"";width:32px;height:1px;background:var(--copper);display:inline-block;flex-shrink:0;}
+.sec-num{font-family:'Barlow Condensed',sans-serif;font-weight:300;letter-spacing:0.4em;
+  color:var(--copper-dark);font-size:0.7rem;text-transform:uppercase;}
+h2.section-title{font-size:clamp(2.4rem,7vw,4.6rem);color:var(--white);
+  margin-bottom:clamp(28px,4vw,48px);text-transform:uppercase;}
+.lead{font-family:'Barlow',sans-serif;font-weight:300;font-size:clamp(1rem,2vw,1.18rem);
+  color:#cfccc6;max-width:64ch;}
+p{font-weight:300;color:#bdbab4;}
+p strong{color:var(--white);font-weight:500;}
+.serif{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;color:var(--copper-light);}
+.body-copy{max-width:66ch;margin-top:clamp(18px,2.4vw,26px);font-size:clamp(0.98rem,1.3vw,1.06rem);line-height:1.78;}
+.body-copy + .body-copy{margin-top:18px;}
+
+/* ── DIVIDER ── */
+.divider{height:1px;background:linear-gradient(90deg,transparent,var(--copper-dark) 18%,var(--copper) 50%,var(--copper-dark) 82%,transparent);
+  border:none;margin:0 auto;width:100%;opacity:0.55;}
+.divider-block{padding:0;}
+.divider-block .wrap{padding-top:0;padding-bottom:0;}
+
+/* ── REVEAL ── */
+.reveal{opacity:0;transform:translateY(28px);
+  transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1);}
+.reveal.in{opacity:1;transform:none;}
+.reveal.dly1{transition-delay:.08s;} .reveal.dly2{transition-delay:.16s;}
+.reveal.dly3{transition-delay:.24s;} .reveal.dly4{transition-delay:.32s;}
+
+/* ── LOCKUP (equalizer) ── */
+.lockup{display:flex;align-items:center;gap:14px;z-index:2;}
+.lockup-mark{display:flex;gap:3px;align-items:flex-end;height:26px;}
+.lockup-mark span{display:block;width:3px;background:var(--copper);border-radius:1px;animation:grind 2.2s ease-in-out infinite;}
+.lockup-mark span:nth-child(1){height:40%;animation-delay:0s;}
+.lockup-mark span:nth-child(2){height:75%;animation-delay:.2s;}
+.lockup-mark span:nth-child(3){height:55%;animation-delay:.4s;}
+.lockup-mark span:nth-child(4){height:100%;animation-delay:.6s;}
+@keyframes grind{0%,100%{transform:scaleY(1);opacity:0.85;}50%{transform:scaleY(0.45);opacity:1;}}
+.lockup-name{font-family:'Barlow Condensed',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:0.34em;font-size:0.82rem;color:var(--white);}
+
+/* ── ICON CHIP ── */
+.icon-chip{width:50px;height:50px;border-radius:13px;flex-shrink:0;
+  background:radial-gradient(circle at 50% 30%,rgba(187,114,90,0.16),rgba(8,8,8,0.4));
+  border:1px solid var(--copper-dark);display:flex;align-items:center;justify-content:center;}
+.icon-chip svg{width:25px;height:25px;stroke:var(--copper);fill:none;stroke-width:1.6;}
+.icon-chip.round{border-radius:50%;}
+
+/* ── HERO ── */
+header.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;
+  padding-top:clamp(36px,6vw,56px);padding-bottom:clamp(36px,6vw,56px);position:relative;}
+header.hero::after{content:"";position:absolute;bottom:0;left:0;right:0;height:40%;
+  background:radial-gradient(ellipse at 30% 100%,rgba(187,114,90,0.10),transparent 70%);pointer-events:none;}
+.hero-top{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;}
+.hero-conf{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.3em;
+  font-size:0.66rem;color:var(--muted);border:1px solid var(--border);padding:6px 14px;}
+.hero-mid{position:relative;z-index:2;}
+.hero-client{font-family:'Barlow Condensed',sans-serif;font-weight:400;letter-spacing:0.34em;
+  text-transform:uppercase;color:var(--copper);font-size:clamp(0.8rem,2vw,1rem);margin-bottom:clamp(20px,3vw,30px);}
+.hero-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(3rem,11vw,8rem);text-transform:uppercase;
+  color:var(--white);line-height:0.86;letter-spacing:0.01em;}
+.hero-title .row2{color:var(--copper);display:block;}
+.hero-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;color:var(--copper-light);
+  font-size:clamp(1.2rem,3vw,1.9rem);margin-top:clamp(20px,3vw,30px);max-width:44ch;line-height:1.35;}
+.hero-meta{display:flex;flex-wrap:wrap;gap:clamp(16px,3vw,42px);margin-top:clamp(30px,4vw,46px);
+  font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.18em;font-size:0.78rem;color:var(--muted);}
+.hero-meta span strong{color:var(--white);font-weight:500;display:block;margin-top:4px;letter-spacing:0.14em;}
+.hero-meta span strong.copper{color:var(--copper-light);}
+.scroll-hint{display:flex;align-items:center;gap:10px;font-family:'Barlow Condensed',sans-serif;
+  text-transform:uppercase;letter-spacing:0.28em;font-size:0.66rem;color:var(--muted);z-index:2;}
+.scroll-hint svg{width:16px;height:16px;stroke:var(--copper);fill:none;stroke-width:1.6;animation:bob 1.9s ease-in-out infinite;}
+@keyframes bob{0%,100%{transform:translateY(0);}50%{transform:translateY(5px);}}
+
+/* ── CARDS ── */
+.card{background:var(--card);border:1px solid var(--border);padding:clamp(26px,3.4vw,38px);
+  transition:border-color .5s ease,transform .5s ease;}
+.card:hover{border-color:var(--border-mid);transform:translateY(-3px);}
+.card h3{font-size:clamp(1.5rem,3vw,1.9rem);color:var(--white);margin-bottom:14px;text-transform:uppercase;}
+.card .micro{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.24em;font-size:0.64rem;color:var(--copper);margin-bottom:16px;}
+.card p{font-size:0.96rem;line-height:1.72;}
+.accent-card{position:relative;overflow:hidden;}
+.accent-card::before{content:"";position:absolute;top:0;left:0;width:100%;height:2px;
+  background:linear-gradient(90deg,var(--copper),var(--copper-dark));}
+.card-grid{display:grid;gap:clamp(14px,2vw,22px);grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.card-grid.wide{grid-template-columns:repeat(auto-fit,minmax(330px,1fr));}
+
+/* ── TICK LIST ── */
+.tick-list{list-style:none;}
+.tick-list li{font-size:0.92rem;color:#bdbab4;padding:9px 0 9px 18px;position:relative;border-top:1px solid var(--border);}
+.tick-list li:first-child{border-top:none;}
+.tick-list li::before{content:"";position:absolute;left:0;top:16px;width:7px;height:1px;background:var(--copper);}
+.tick-list li b{color:var(--white);font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:0.04em;margin-right:3px;}
+
+/* ── CHIPS ── */
+.chip{font-family:'Barlow Condensed',sans-serif;font-weight:500;text-transform:uppercase;
+  letter-spacing:0.14em;font-size:0.68rem;color:var(--black);background:var(--copper);
+  display:inline-block;padding:4px 12px;}
+.chip-out{font-family:'Barlow Condensed',sans-serif;font-weight:500;text-transform:uppercase;
+  letter-spacing:0.14em;font-size:0.68rem;color:var(--copper-light);background:transparent;
+  border:1px solid var(--copper-dark);display:inline-block;padding:3px 11px;}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;}
+
+/* ── STATEMENT / PULL-QUOTE ── */
+.statement{border-left:2px solid var(--copper);padding:clamp(28px,4vw,52px) clamp(24px,4vw,56px);
+  background:linear-gradient(100deg,rgba(187,114,90,0.06),transparent 60%);}
+.statement p{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;
+  font-size:clamp(1.4rem,3.6vw,2.3rem);line-height:1.32;color:var(--white);}
+.statement .accent{color:var(--copper-light);}
+.attrib{font-family:'Barlow Condensed',sans-serif;font-style:normal;text-transform:uppercase;
+  letter-spacing:0.24em;font-size:0.66rem;color:var(--copper);margin-top:20px;display:block;}
+
+/* ── PANEL ── */
+.panel{border:1px solid var(--copper-dark);
+  background:linear-gradient(120deg,rgba(187,114,90,0.10),transparent 60%);
+  padding:clamp(30px,4.5vw,52px);}
+
+/* ── STEP / INITIATIVE ── */
+.step .s-n{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.6rem,6vw,3.6rem);
+  color:var(--copper-dark);line-height:0.8;margin-bottom:16px;display:block;}
+.step .s-lbl{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.24em;
+  font-size:0.62rem;color:var(--copper);margin-bottom:6px;display:block;}
+
+/* ── CHAIN ── */
+.chain{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:clamp(8px,1.6vw,18px);}
+.chain .item{font-family:'Bebas Neue',sans-serif;font-size:clamp(1.3rem,3.4vw,2.1rem);color:var(--white);text-transform:uppercase;line-height:0.9;}
+.chain .item.final{color:var(--copper);}
+.chain .arrow{color:var(--copper-dark);font-size:clamp(1.1rem,2.6vw,1.7rem);}
+@media(max-width:760px){.chain{flex-direction:column;gap:6px;}.chain .arrow{transform:rotate(90deg);}}
+
+/* ── MULTI-COL PANEL ── */
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--border);background:var(--card);}
+.cols.two{grid-template-columns:1fr 1fr;}
+.cols > div{padding:clamp(26px,3.4vw,40px);position:relative;}
+.cols > div:not(:last-child){border-right:1px solid var(--border);}
+@media(max-width:900px){.cols,.cols.two{grid-template-columns:1fr;}
+  .cols > div:not(:last-child){border-right:none;border-bottom:1px solid var(--border);}}
+
+/* ── TILES ── */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--border);}
+.tile{background:var(--card);padding:clamp(20px,2.6vw,26px);transition:background .4s ease;}
+.tile:hover{background:#151110;}
+.tile .lbl{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.16em;font-size:0.58rem;color:var(--muted);margin-bottom:12px;}
+.tile .val{font-family:'Bebas Neue',sans-serif;font-size:clamp(1.8rem,4vw,2.6rem);color:var(--white);line-height:0.85;}
+.tile .val .u{color:var(--copper);font-size:0.65em;}
+.tile .sub{font-size:0.8rem;color:#c5c2bc;margin-top:8px;line-height:1.5;}
+
+/* ── ASSESSMENT / OUTCOME ROWS (icon + label) ── */
+.mini-grid{display:grid;gap:1px;background:var(--border);grid-template-columns:repeat(auto-fit,minmax(230px,1fr));}
+.mini{background:var(--card);padding:clamp(18px,2.4vw,24px);display:flex;align-items:center;gap:14px;transition:background .4s ease;}
+.mini:hover{background:#151110;}
+.mini .mi{width:20px;height:20px;flex-shrink:0;stroke:var(--copper);fill:none;stroke-width:1.7;}
+.mini span{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.08em;font-size:0.86rem;color:var(--white);line-height:1.2;}
+
+/* ── PRICE FEATURE ── */
+.price-panel{text-align:center;}
+.price-tag{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.3em;font-size:0.68rem;color:var(--copper);margin-bottom:22px;}
+.price-fig{font-family:'Bebas Neue',sans-serif;font-size:clamp(4rem,13vw,8rem);color:var(--white);line-height:0.82;letter-spacing:0.01em;}
+.price-fig .u{color:var(--copper);}
+.price-per{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.2em;font-size:clamp(0.9rem,2vw,1.1rem);color:var(--muted);margin-top:14px;}
+.price-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:26px;}
+
+/* ── INVESTMENT SPLIT ── */
+.inv-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(14px,2vw,22px);align-items:stretch;}
+@media(max-width:820px){.inv-grid{grid-template-columns:1fr;}}
+.inv-name{font-family:'Bebas Neue',sans-serif;font-size:clamp(1.6rem,3.4vw,2.2rem);color:var(--white);text-transform:uppercase;margin-bottom:16px;line-height:0.95;}
+.inv-fig{font-family:'Bebas Neue',sans-serif;font-size:clamp(3rem,7vw,4.4rem);color:var(--white);line-height:0.85;}
+.inv-fig .u{color:var(--copper);}
+.inv-fig .per{font-family:'Barlow Condensed',sans-serif;font-size:0.34em;color:var(--muted);letter-spacing:0.12em;text-transform:uppercase;}
+.inv-desc{font-size:0.92rem;line-height:1.72;margin-top:20px;color:#c5c2bc;}
+.inv-desc strong{color:var(--white);font-weight:500;}
+
+/* ── DISCLAIMER ── */
+.disclaimer{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.22em;
+  font-size:0.62rem;color:var(--muted);margin-top:clamp(24px,3vw,34px);padding-top:18px;border-top:1px solid var(--border);}
+
+/* ── FOOTER ── */
+footer{padding:clamp(50px,7vw,80px) 0 clamp(40px,5vw,60px);text-align:center;position:relative;}
+footer::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent,var(--copper-dark) 40%,var(--copper) 50%,var(--copper-dark) 60%,transparent);opacity:0.5;}
+footer .lockup{justify-content:center;}
+.footer-mark{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.4rem,7vw,4.4rem);color:var(--white);
+  text-transform:uppercase;letter-spacing:0.04em;margin-top:clamp(30px,4vw,46px);}
+.footer-tag{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--copper-light);
+  font-size:clamp(1.1rem,3vw,1.5rem);margin-top:10px;}
+.footer-meta{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.3em;
+  font-size:0.66rem;color:var(--muted);margin-top:24px;}
+
+/* ── VERTICAL JOURNEY FLOW ── */
+.flow{display:flex;flex-direction:column;align-items:stretch;max-width:760px;margin:clamp(32px,4vw,48px) auto 0;}
+.flow-node{position:relative;border:1px solid var(--border);background:var(--card);
+  padding:clamp(18px,2.6vw,26px) clamp(22px,3vw,32px);display:flex;align-items:center;gap:18px;
+  transition:border-color .5s ease,transform .5s ease,background .4s ease;}
+.flow-node:hover{border-color:var(--copper-dark);transform:translateX(4px);background:#151110;}
+.flow-node .fn-n{font-family:'Bebas Neue',sans-serif;font-size:clamp(1.3rem,2.6vw,1.7rem);
+  color:var(--copper-dark);line-height:0.8;flex-shrink:0;width:38px;}
+.flow-node .fn-body{min-width:0;}
+.flow-node .fn-t{font-family:'Barlow Condensed',sans-serif;font-weight:600;text-transform:uppercase;
+  letter-spacing:0.06em;font-size:clamp(0.94rem,1.8vw,1.08rem);color:var(--white);line-height:1.15;}
+.flow-node .fn-s{font-size:0.86rem;color:#c5c2bc;margin-top:3px;line-height:1.45;}
+.flow-node.final{border-color:var(--copper-dark);
+  background:linear-gradient(120deg,rgba(187,114,90,0.10),transparent 60%);}
+.flow-node.final .fn-n,.flow-node.final .fn-t{color:var(--copper-light);}
+.flow-arrow{display:flex;justify-content:center;padding:8px 0;color:var(--copper-dark);}
+.flow-arrow svg{width:18px;height:18px;stroke:var(--copper-dark);fill:none;stroke-width:1.8;}
+
+/* ── FLYWHEEL (looping authority ecosystem) ── */
+.wheel{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--border);
+  margin-top:clamp(32px,4vw,48px);}
+.wheel-step{background:var(--card);padding:clamp(18px,2.4vw,24px);position:relative;
+  transition:background .4s ease;overflow:hidden;}
+.wheel-step:hover{background:#151110;}
+.wheel-step::before{content:"";position:absolute;top:0;left:0;width:100%;height:2px;
+  background:linear-gradient(90deg,var(--copper),var(--copper-dark));opacity:0;transition:opacity .4s ease;}
+.wheel-step:hover::before{opacity:1;}
+.wheel-step .ws-n{font-family:'Barlow Condensed',sans-serif;font-weight:300;letter-spacing:0.3em;
+  font-size:0.62rem;color:var(--copper-dark);text-transform:uppercase;}
+.wheel-step .ws-t{font-family:'Bebas Neue',sans-serif;font-size:clamp(1.1rem,2.2vw,1.4rem);
+  color:var(--white);text-transform:uppercase;line-height:0.95;margin-top:8px;}
+.wheel-step.loop{background:linear-gradient(120deg,rgba(187,114,90,0.12),transparent 60%);}
+.wheel-step.loop .ws-t{color:var(--copper-light);}
+.wheel-note{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:clamp(22px,3vw,30px);
+  font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.24em;
+  font-size:0.68rem;color:var(--copper);}
+.wheel-note svg{width:18px;height:18px;stroke:var(--copper);fill:none;stroke-width:1.7;}
+
+/* ── MONTHLY OUTPUT SUMMARY (count tiles) ── */
+.output-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1px;background:var(--border);
+  margin-top:clamp(30px,4vw,44px);}
+.output-cell{background:var(--card);padding:clamp(20px,2.6vw,28px);position:relative;overflow:hidden;
+  transition:background .4s ease;}
+.output-cell:hover{background:#151110;}
+.output-cell::before{content:"";position:absolute;top:0;left:0;width:100%;height:2px;
+  background:linear-gradient(90deg,var(--copper),var(--copper-dark));opacity:0;transition:opacity .4s ease;}
+.output-cell:hover::before{opacity:1;}
+.output-cell .oc-n{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.2rem,5vw,3.1rem);color:var(--copper-light);line-height:0.82;}
+.output-cell .oc-n .plus{font-size:0.6em;color:var(--copper-dark);}
+.output-cell .oc-t{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.1em;
+  font-size:0.78rem;font-weight:500;color:var(--white);margin-top:10px;line-height:1.25;}
+.output-cell.managed .oc-n{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:clamp(1rem,2vw,1.15rem);
+  color:var(--copper);letter-spacing:0.14em;text-transform:uppercase;line-height:1.1;padding-top:6px;}
+.output-line{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;
+  font-size:clamp(1.5rem,4vw,2.4rem);line-height:1.3;color:var(--white);text-align:center;
+  max-width:24ch;margin:clamp(30px,4vw,46px) auto 0;}
+.output-line .accent{color:var(--copper-light);}
+
+/* ── VALUE-REPLACES GRID ── */
+.replaces{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--border);
+  margin-top:clamp(30px,4vw,44px);}
+.replaces .r-item{background:var(--card);padding:clamp(18px,2.4vw,24px);display:flex;align-items:center;gap:13px;
+  transition:background .4s ease;}
+.replaces .r-item:hover{background:#151110;}
+.replaces .r-item svg{width:19px;height:19px;flex-shrink:0;stroke:var(--copper);fill:none;stroke-width:1.7;}
+.replaces .r-item span{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.08em;
+  font-size:0.84rem;color:var(--white);line-height:1.2;}
+
+/* ── MOTION SAFE ── */
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none;}
+  html{scroll-behavior:auto;}
+  .lockup-mark span{animation:none !important;}
+  .scroll-hint svg{animation:none;}
+}
+
+/* ── PRINT ── */
+@media print{
+  body{background:#fff;color:#000;}
+  .grain,header.hero::after,footer::before,.scroll-hint{display:none;}
+  .reveal{opacity:1!important;transform:none!important;}
+  .card,.panel,.statement,.tile,.mini,.cols,.step,.price-panel,.flow-node,.wheel-step,.replaces .r-item,.output-cell{break-inside:avoid;}
+  section{padding:24px 0;}
+  header.hero{min-height:auto;}
+  .hero-title,h2.section-title,.card h3,.inv-name,.footer-mark{color:#111;}
+  p,.lead,.body-copy,.tick-list li{color:#333;}
+  .divider,footer::before{opacity:1;}
+  .reveal,.lockup-mark span{animation:none!important;opacity:1!important;}
+}
+</style>
+</head>
+<body>
+<svg class="grain"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+
+<!-- ══ HERO ══ -->
+<header class="hero">
+  <div class="wrap hero-top">
+    <div class="lockup reveal">
+      <div class="lockup-mark"><span></span><span></span><span></span><span></span></div>
+      <div class="lockup-name">Daily Grind Media</div>
+    </div>
+    <div class="hero-conf reveal">Confidential · Phase Two</div>
+  </div>
+
+  <div class="wrap hero-mid">
+    <div class="hero-client reveal">Prepared for Yoshizumi Insurance Agency · San Diego County</div>
+    <h1 class="hero-title reveal dly1">90-Day Authority<span class="row2">Growth Plan</span></h1>
+    <p class="hero-sub reveal dly2">Building San Diego's most trusted insurance authority — turning expertise into visibility.</p>
+    <div class="hero-meta reveal dly3">
+      <span>Engagement<strong>Phase Two · Visibility</strong></span>
+      <span>Prepared By<strong>Daily Grind Media</strong></span>
+      <span>Investment<strong class="copper">$2,500 / mo · 90 Days</strong></span>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="scroll-hint reveal dly4">
+      Scroll to begin
+      <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+    </div>
+  </div>
+</header>
+
+<!-- ══ 01 EXECUTIVE SUMMARY ══ -->
+<div class="divider-block"><div class="wrap"><div class="divider"></div></div></div>
+<section id="summary">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span class="sec-num">01</span> Executive Summary</div>
+    <h2 class="section-title reveal">The Foundation Is Built<br>Now Comes Visibility</h2>
+    <p class="lead reveal">Over Phase One, we built the two assets every modern agency depends on — a distinct brand and a website worthy of it. That work is finished. What comes next is making it seen.</p>
+
+    <p class="body-copy reveal">Yoshizumi Insurance Agency now looks and reads like exactly what it is: a boutique, independent firm that shops across 30+ carriers and handles every claim personally. That foundation is rare, and it is complete. The website is the destination. What it does not yet have is a steady stream of qualified people arriving at it — and building that stream is the entire purpose of this next phase.</p>
+
+    <p class="body-copy reveal">The opportunity in front of the agency is not another service. It is <strong>consistency</strong>. Every week, Kiyoma answers the exact questions thousands of Californians are typing into Google — fire-zone coverage, non-renewals, the FAIR Plan, insuring a home "no one will write." The goal of this plan is simple: put that expertise in front of San Diego's homeowners, business owners, and real estate professionals every single week, without adding meaningful work to Kiyoma's plate.</p>
+
+    <div class="statement reveal" style="margin-top:clamp(34px,5vw,56px)">
+      <p>Yoshizumi has already earned the credibility most agencies chase for a decade. The next 90 days are about converting that credibility into <span class="accent">visibility</span> — and visibility into growth.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 02 MARKETING ASSESSMENT ══ -->
+<div class="divider-block"><div class="wrap"><div class="divider"></div></div></div>
+<section id="assessment">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span class="sec-num">02</span> Current Marketing Assessment</div>
+    <h2 class="section-title reveal">A Candid Audit<br>Of Where Things Stand</h2>
+    <p class="lead reveal">Before recommending anything, we assessed the agency's marketing position as it exists today. The picture is unusually strong on the fundamentals — and unusually underleveraged on distribution.</p>
+
+    <div class="mini-grid reveal" style="margin-top:clamp(30px,4vw,44px)">
+      <div class="mini"><svg class="mi" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Professional Website</span></div>
+      <div class="mini"><svg class="mi" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Strong Branding</span></div>
+      <div class="mini"><svg class="mi" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Excellent Reputation</span></div>
+      <div class="mini"><svg class="mi" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Deep Expertise</span></div>
+      <div class="mini"><svg class="mi" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Local Relationships</span></div>
+      <div class="mini"><svg class="mi" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>CBS 8 News Appearances</span></div>
+      <div class="mini"><svg class="mi" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Existing Market Trust</span></div>
+      <div class="mini"><svg class="mi" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Realtor Referral Network</span></div>
+    </div>
+
+    <div class="panel reveal" style="margin-top:clamp(28px,3.6vw,40px)">
+      <p style="font-size:clamp(1rem,1.6vw,1.12rem);line-height:1.72;color:#cfccc6;"><strong>The gap is not credibility — it is leverage.</strong> Although these assets firmly establish trust, they are not yet being fully used to generate consistent visibility online. The agency's authority currently lives in one-to-one conversations, a handful of news segments, and word of mouth. None of it is compounding. Each of these strengths is a raw material that, published consistently, becomes a durable marketing asset.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 03 AUTHORITY ASSETS ══ -->
+<div class="divider-block"><div class="wrap"><div class="divider"></div></div></div>
+<section id="assets">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span class="sec-num">03</span> Current Authority Assets</div>
+    <h2 class="section-title reveal">Most Firms Spend Years<br>Yoshizumi Already Has It</h2>
+    <p class="lead reveal">Authority is the hardest thing in professional services to manufacture. It cannot be bought and it cannot be rushed. The agency has quietly accumulated every ingredient of it. Our role is not to create authority — it is to <span class="serif">amplify what already exists.</span></p>
+
+    <div class="card-grid wide" style="margin-top:clamp(32px,4vw,48px)">
+      <div class="card accent-card reveal">
+        <div class="icon-chip" style="margin-bottom:20px"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M12 12v9M8 21h8"/></svg></div>
+        <h3>Professional Brand</h3>
+        <p>A cohesive identity that signals a boutique firm — not a captive agent selling one company's product.</p>
+      </div>
+      <div class="card accent-card reveal dly1">
+        <div class="icon-chip" style="margin-bottom:20px"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <h3>Modern Website</h3>
+        <p>A destination built to convert, finished and ready to receive qualified traffic.</p>
+      </div>
+      <div class="card accent-card reveal dly2">
+        <div class="icon-chip" style="margin-bottom:20px"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg></div>
+        <h3>CBS 8 Features</h3>
+        <p>Third-party media validation on the California insurance crisis — the news treating Kiyoma as its trusted source.</p>
+      </div>
+      <div class="card accent-card reveal">
+        <div class="icon-chip" style="margin-bottom:20px"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 8 8 10 4.5-2 8-5 8-10V6z"/></svg></div>
+        <h3>Industry Experience</h3>
+        <p>Over a decade writing coverage in the hardest insurance market in the country, since 2013.</p>
+      </div>
+      <div class="card accent-card reveal dly1">
+        <div class="icon-chip" style="margin-bottom:20px"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15 9 22 9 16 14 18 21 12 17 6 21 8 14 2 9 9 9"/></svg></div>
+        <h3>Trusted Reputation</h3>
+        <p>A referral-driven client base built on claims handled personally, from first call through close.</p>
+      </div>
+      <div class="card accent-card reveal dly2">
+        <div class="icon-chip" style="margin-bottom:20px"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l3 8 4-16 3 8h4"/></svg></div>
+        <h3>Insurance Expertise</h3>
+        <p>Fluent, current answers to the exact questions the entire market is asking right now.</p>
+      </div>
+      <div class="card accent-card reveal">
+        <div class="icon-chip" style="margin-bottom:20px"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Community Ties</h3>
+        <p>Established relationships with realtors, lenders, attorneys, and neighbors across the county.</p>
+      </div>
+    </div>
+
+    <div class="statement reveal" style="margin-top:clamp(30px,4vw,44px)">
+      <p>Very few local agencies hold media validation, genuine specialist expertise, a finished brand, and an established referral network <span class="accent">at the same time.</span> That combination is the fuel an authority system runs on — and it is already in place.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 04 KEY OPPORTUNITIES ══ -->
+<div class="divider-block"><div class="wrap"><div class="divider"></div></div></div>
+<section id="opportunities">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span class="sec-num">04</span> Key Opportunities</div>
+    <h2 class="section-title reveal">Where Authority Is<br>Being Left On The Table</h2>
+    <p class="lead reveal">Five opportunities the agency already has the raw materials to capture. None require new expertise — only a system to capture and distribute the expertise that already exists.</p>
+
+    <div class="card-grid wide" style="margin-top:clamp(32px,4vw,48px)">
+      <div class="card accent-card step reveal">
+        <span class="s-lbl">Opportunity</span>
+        <span class="s-n">01</span>
+        <div class="micro">Captured Expertise</div>
+        <h3 style="font-size:clamp(1.35rem,2.6vw,1.7rem)">Expertise Isn't Being Captured</h3>
+        <p>Every week, Kiyoma answers questions thousands of Californians are searching right now — how to insure a fire-mapped home, what to do about a non-renewal, whether the FAIR Plan is the right move. <strong>Those conversations disappear the moment they end.</strong> They should instead become educational content that keeps working long after the call — answering the same question for the next thousand people who ask it.</p>
+        <div class="chip-row"><span class="chip-out">Knowledge Extraction</span><span class="chip-out">Evergreen Content</span></div>
+      </div>
+
+      <div class="card accent-card step reveal dly1">
+        <span class="s-lbl">Opportunity</span>
+        <span class="s-n">02</span>
+        <div class="micro">Media Leverage</div>
+        <h3 style="font-size:clamp(1.35rem,2.6vw,1.7rem)">CBS 8 Authority Is Underleveraged</h3>
+        <p>Being featured on CBS 8 is not just publicity. It is <strong>third-party validation</strong> — the local news treating Kiyoma as the market's trusted resource on the insurance crisis. Very few agencies ever earn that. Yet today those appearances live as one-time segments rather than a permanent asset. They should become podcast episodes, reels, articles, posts, email campaigns, and resources — a library of evergreen authority, all tracing back to a credential competitors will never hold.</p>
+        <div class="chip-row"><span class="chip-out">Third-Party Validation</span><span class="chip-out">Repurposing</span></div>
+      </div>
+
+      <div class="card accent-card step reveal dly2">
+        <span class="s-lbl">Opportunity</span>
+        <span class="s-n">03</span>
+        <div class="micro">Traffic Engine</div>
+        <h3 style="font-size:clamp(1.35rem,2.6vw,1.7rem)">The Website Needs Traffic</h3>
+        <p>The website is now the destination — polished, credible, ready. The next phase is building the <strong>multiple pathways</strong> that continuously send qualified visitors back to it. A great website with no traffic is a storefront on an empty street. Consistent content across search, social, and email becomes the roads that lead people to the door.</p>
+        <div class="chip-row"><span class="chip-out">Distribution</span><span class="chip-out">Qualified Traffic</span></div>
+      </div>
+
+      <div class="card accent-card step reveal">
+        <span class="s-lbl">Opportunity</span>
+        <span class="s-n">04</span>
+        <div class="micro">Referral Expansion</div>
+        <h3 style="font-size:clamp(1.35rem,2.6vw,1.7rem)">The Realtor Opportunity Is Open</h3>
+        <p>California insurance has quietly become one of the biggest obstacles in real estate — escrows delayed, deals renegotiated, buyers walking away over premiums they never anticipated. Agents and lenders urgently need a trusted resource to send clients to. <strong>Consistent content positions Yoshizumi as that resource</strong> — the name a realtor thinks of first, for homeowners and the professionals who serve them.</p>
+        <div class="chip-row"><span class="chip-out">Realtor Positioning</span><span class="chip-out">Referral Growth</span></div>
+      </div>
+
+      <div class="card accent-card step reveal dly1">
+        <span class="s-lbl">Opportunity</span>
+        <span class="s-n">05</span>
+        <div class="micro">Search Visibility</div>
+        <h3 style="font-size:clamp(1.35rem,2.6vw,1.7rem)">Search Rewards The Expert</h3>
+        <p>Google increasingly rewards demonstrated expertise. Genuinely helpful content — mapped to what people in San Diego County actually search — builds local SEO authority over time. <strong>The agency has the expertise; search visibility is what makes it discoverable.</strong> Every published answer becomes a durable, searchable asset that keeps working month after month.</p>
+        <div class="chip-row"><span class="chip-out">Local SEO</span><span class="chip-out">Compounding Value</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 05 RECOMMENDATION ══ -->
+<div class="divider-block"><div class="wrap"><div class="divider"></div></div></div>
+<section id="recommendation">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span class="sec-num">05</span> Our Recommendation</div>
+    <h2 class="section-title reveal">One Conversation<br>A Month Of Visibility</h2>
+    <p class="lead reveal">The five opportunities share one root cause and one solution. The agency does not need more platforms, tools, or more of Kiyoma's time. It needs a repeatable system that captures expertise once and distributes it everywhere.</p>
+
+    <div class="panel reveal" style="margin-top:clamp(32px,4vw,48px)">
+      <div class="micro" style="font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.24em;font-size:0.64rem;color:var(--copper);margin-bottom:16px;">The Approach</div>
+      <h3 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(1.8rem,4vw,2.8rem);color:var(--white);text-transform:uppercase;margin-bottom:20px;line-height:0.95;">A Repeatable Authority System</h3>
+      <p style="font-size:clamp(1rem,1.5vw,1.1rem);line-height:1.74;max-width:64ch;">Rather than treating every channel as a separate effort, we build a single monthly engine. One focused conversation with Kiyoma — the kind he already has every day — is captured professionally, then systematically transformed into an entire month of educational content across search, social, video, and email.</p>
+      <p style="font-size:clamp(1rem,1.5vw,1.1rem);line-height:1.74;max-width:64ch;margin-top:16px;">The objective is <strong style="color:var(--copper-light)">maximum visibility with minimal time commitment.</strong> The agency's most limited resource is Kiyoma's attention. This system is built to protect it — extracting the maximum authority from the minimum time.</p>
+    </div>
+
+    <div class="micro reveal" style="font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.24em;font-size:0.64rem;color:var(--copper);margin:clamp(40px,5vw,60px) 0 4px;text-align:center;">The Authority Flywheel</div>
+    <p class="lead reveal" style="text-align:center;margin:0 auto;">One conversation sets an entire ecosystem in motion — each output feeding the next, and the whole cycle repeating every month.</p>
+
+    <div class="wheel reveal">
+      <div class="wheel-step"><div class="ws-n">Input</div><div class="ws-t">One Conversation</div></div>
+      <div class="wheel-step"><div class="ws-n">Step 01</div><div class="ws-t">Podcast Episode</div></div>
+      <div class="wheel-step"><div class="ws-n">Step 02</div><div class="ws-t">Video Reels</div></div>
+      <div class="wheel-step"><div class="ws-n">Step 03</div><div class="ws-t">SEO Articles</div></div>
+      <div class="wheel-step"><div class="ws-n">Step 04</div><div class="ws-t">Email Campaigns</div></div>
+      <div class="wheel-step"><div class="ws-n">Step 05</div><div class="ws-t">Social Posts</div></div>
+      <div class="wheel-step"><div class="ws-n">Step 06</div><div class="ws-t">Google Business Profile</div></div>
+      <div class="wheel-step"><div class="ws-n">Step 07</div><div class="ws-t">Local Search Visibility</div></div>
+      <div class="wheel-step"><div class="ws-n">Step 08</div><div class="ws-t">Trust &amp; Authority</div></div>
+      <div class="wheel-step"><div class="ws-n">Step 09</div><div class="ws-t">Website Traffic</div></div>
+      <div class="wheel-step"><div class="ws-n">Step 10</div><div class="ws-t">Consultations</div></div>
+      <div class="wheel-step"><div class="ws-n">Step 11</div><div class="ws-t">New Clients</div></div>
+      <div class="wheel-step loop"><div class="ws-n">And Again</div><div class="ws-t">Repeat Monthly</div></div>
+    </div>
+    <div class="wheel-note reveal">
+      <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M23 4v6h-6M1 20v-6h6"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+      Every month, the flywheel turns again — and each turn compounds the last.
+    </div>
+  </div>
+</section>
+
+<!-- ══ 06 HOW THIS WORKS ══ -->
+<div class="divider-block"><div class="wrap"><div class="divider"></div></div></div>
+<section id="how-this-works">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span class="sec-num">06</span> How This Works</div>
+    <h2 class="section-title reveal">You Show Up Once<br>We Handle The Rest</h2>
+    <p class="lead reveal">The entire engagement is built around one principle: your time is the scarcest resource, so we protect it. The division of labor is deliberately, dramatically lopsided.</p>
+
+    <div class="cols two reveal" style="margin-top:clamp(32px,4vw,48px)">
+      <div>
+        <div class="micro" style="font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.24em;font-size:0.64rem;color:var(--muted);margin-bottom:14px;">Your Role</div>
+        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(1.7rem,3.4vw,2.4rem);color:var(--white);text-transform:uppercase;margin-bottom:20px;">The Expert</h3>
+        <ul class="tick-list">
+          <li>Show up for one monthly recording session</li>
+          <li>Share your expertise, the way you already do daily</li>
+          <li>Review content only when you want to</li>
+          <li>Continue serving your clients</li>
+        </ul>
+        <div class="serif" style="font-size:clamp(1.15rem,2.4vw,1.5rem);margin-top:24px;">Approximately two hours of your time each month.</div>
+      </div>
+      <div style="background:linear-gradient(120deg,rgba(187,114,90,0.08),transparent 60%);">
+        <div class="micro" style="font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.24em;font-size:0.64rem;color:var(--copper);margin-bottom:14px;">Our Role</div>
+        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(1.7rem,3.4vw,2.4rem);color:var(--white);text-transform:uppercase;margin-bottom:20px;">Everything Else</h3>
+        <ul class="tick-list">
+          <li>Monthly strategy &amp; content planning</li>
+          <li>Professional video &amp; podcast production</li>
+          <li>Editing &amp; copywriting</li>
+          <li>SEO content &amp; email campaigns</li>
+          <li>Google Business Profile &amp; local search</li>
+          <li>Publishing &amp; platform management</li>
+          <li>Analytics &amp; continuous optimization</li>
+        </ul>
+        <div class="serif" style="font-size:clamp(1.15rem,2.4vw,1.5rem);margin-top:24px;">You focus on running your business. <span style="color:var(--copper-light)">We make sure people see it.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 07 WHAT SUCCESS LOOKS LIKE ══ -->
+<div class="divider-block"><div class="wrap"><div class="divider"></div></div></div>
+<section id="success">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span class="sec-num">07</span> What Success Looks Like</div>
+    <h2 class="section-title reveal">A Question Asked<br>An Agency Found</h2>
+    <p class="lead reveal">Picture the path a single insurance question travels once the system is running. This is not a content calendar — it is a repeatable route from a stranger's search to a lifelong client.</p>
+
+    <div class="flow reveal">
+      <div class="flow-node"><div class="fn-n">01</div><div class="fn-body"><div class="fn-t">The Question Arises</div><div class="fn-s">A San Diego homeowner or realtor hits an insurance problem — a non-renewal, a fire-zone quote, a stalled escrow.</div></div></div>
+      <div class="flow-arrow"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg></div>
+      <div class="flow-node"><div class="fn-n">02</div><div class="fn-body"><div class="fn-t">They Search Google or YouTube</div><div class="fn-s">They turn to search for a trustworthy answer — exactly where the agency's content is now waiting.</div></div></div>
+      <div class="flow-arrow"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg></div>
+      <div class="flow-node"><div class="fn-n">03</div><div class="fn-body"><div class="fn-t">They Find Kiyoma's Expertise</div><div class="fn-s">One of his educational videos or articles answers the exact question — clearly, credibly, generously.</div></div></div>
+      <div class="flow-arrow"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg></div>
+      <div class="flow-node"><div class="fn-n">04</div><div class="fn-body"><div class="fn-t">They Visit YoshizumiAgency.com</div><div class="fn-s">Trust already established, they arrive at the website — the destination Phase One built.</div></div></div>
+      <div class="flow-arrow"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg></div>
+      <div class="flow-node"><div class="fn-n">05</div><div class="fn-body"><div class="fn-t">They Schedule a Consultation</div><div class="fn-s">The relationship begins — not as a cold lead, but as someone who already values Kiyoma's guidance.</div></div></div>
+      <div class="flow-arrow"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg></div>
+      <div class="flow-node"><div class="fn-n">06</div><div class="fn-body"><div class="fn-t">They Become a Client</div><div class="fn-s">Coverage shopped across 30+ carriers, the claim handled personally — the agency's model does the rest.</div></div></div>
+      <div class="flow-arrow"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg></div>
+      <div class="flow-node"><div class="fn-n">07</div><div class="fn-body"><div class="fn-t">They Refer Others</div><div class="fn-s">A well-served client sends neighbors, realtors, and colleagues — the referral engine the agency already runs on.</div></div></div>
+      <div class="flow-arrow"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg></div>
+      <div class="flow-node final"><div class="fn-n">↻</div><div class="fn-body"><div class="fn-t">The Cycle Repeats</div><div class="fn-s">And the content published this month keeps working — answering the next question, for the next person, indefinitely.</div></div></div>
+    </div>
+
+    <div class="statement reveal" style="margin-top:clamp(34px,5vw,56px)">
+      <p>We are not simply creating content. We are building a long-term <span class="accent">authority engine</span> — one that consistently turns expertise into trust, visibility, and business growth.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 06 THE PLAN ══ -->
+<div class="divider-block"><div class="wrap"><div class="divider"></div></div></div>
+<section id="plan">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span class="sec-num">08</span> The 90-Day Authority Growth Plan</div>
+    <h2 class="section-title reveal">A 90-Day Engagement<br>By Design</h2>
+    <p class="lead reveal">Visibility is not built in a single burst — it is built through consistency. Ninety days is the shortest window in which a publishing system can establish rhythm, generate real performance data, and begin to compound.</p>
+
+    <div class="panel price-panel reveal" style="margin-top:clamp(34px,4.5vw,52px)">
+      <div class="price-tag">Fully Managed Engagement</div>
+      <div class="price-fig"><span class="u">$</span>2,500</div>
+      <div class="price-per">Per Month · 3-Month Commitment</div>
+      <div class="price-chips">
+        <span class="chip">Fully Managed</span>
+        <span class="chip-out">Phase Two</span>
+      </div>
+    </div>
+
+    <div class="card-grid reveal" style="margin-top:clamp(24px,3vw,34px)">
+      <div class="card accent-card"><span class="s-lbl" style="font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.24em;font-size:0.62rem;color:var(--copper);display:block;margin-bottom:8px;">Why 90 Days</span><h3 style="font-size:clamp(1.3rem,2.4vw,1.6rem)">Momentum</h3><p>Authority builds on itself. The second month always outperforms the first.</p></div>
+      <div class="card accent-card"><span class="s-lbl" style="font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.24em;font-size:0.62rem;color:var(--copper);display:block;margin-bottom:8px;">Why 90 Days</span><h3 style="font-size:clamp(1.3rem,2.4vw,1.6rem)">Consistency</h3><p>Steady presence is what search engines and audiences reward — not one-off bursts.</p></div>
+      <div class="card accent-card"><span class="s-lbl" style="font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.24em;font-size:0.62rem;color:var(--copper);display:block;margin-bottom:8px;">Why 90 Days</span><h3 style="font-size:clamp(1.3rem,2.4vw,1.6rem)">Data</h3><p>Ninety days produces enough signal to see what genuinely resonates with the market.</p></div>
+      <div class="card accent-card"><span class="s-lbl" style="font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.24em;font-size:0.62rem;color:var(--copper);display:block;margin-bottom:8px;">Why 90 Days</span><h3 style="font-size:clamp(1.3rem,2.4vw,1.6rem)">Optimization</h3><p>Each month's learnings sharpen the next — the system improves as it runs.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 09 YOUR MONTHLY AUTHORITY ENGINE (summary) ══ -->
+<div class="divider-block"><div class="wrap"><div class="divider"></div></div></div>
+<section id="engine-summary">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span class="sec-num">09</span> Your Monthly Authority Engine</div>
+    <h2 class="section-title reveal">One Conversation<br>An Entire Month</h2>
+    <p class="lead reveal">Before the details, here's the scope at a glance. Every month, a single recording session becomes this — a complete, coordinated body of published work.</p>
+
+    <div class="output-grid reveal">
+      <div class="output-cell"><div class="oc-n">1</div><div class="oc-t">Podcast Episode</div></div>
+      <div class="output-cell"><div class="oc-n">5</div><div class="oc-t">Talking-Head Reels</div></div>
+      <div class="output-cell"><div class="oc-n">10</div><div class="oc-t">LinkedIn Posts</div></div>
+      <div class="output-cell"><div class="oc-n">10</div><div class="oc-t">Facebook Posts</div></div>
+      <div class="output-cell"><div class="oc-n">5</div><div class="oc-t">X Threads</div></div>
+      <div class="output-cell"><div class="oc-n">4</div><div class="oc-t">Email Campaigns</div></div>
+      <div class="output-cell"><div class="oc-n">4</div><div class="oc-t">SEO Blog Articles</div></div>
+      <div class="output-cell managed"><div class="oc-n">Static</div><div class="oc-t">Ad Concepts</div></div>
+      <div class="output-cell managed"><div class="oc-n">Google</div><div class="oc-t">Business Profile Activity</div></div>
+      <div class="output-cell managed"><div class="oc-n">Full</div><div class="oc-t">Podcast Distribution</div></div>
+      <div class="output-cell managed"><div class="oc-n">Ongoing</div><div class="oc-t">Publishing &amp; Management</div></div>
+      <div class="output-cell managed"><div class="oc-n">Included</div><div class="oc-t">Knowledge Extraction &amp; Monthly Strategy</div></div>
+    </div>
+
+    <div class="output-line reveal">One conversation becomes an entire <span class="accent">month's marketing ecosystem.</span></div>
+  </div>
+</section>
+
+<!-- ══ 10 EVERYTHING MANAGED EVERY MONTH ══ -->
+<div class="divider-block"><div class="wrap"><div class="divider"></div></div></div>
+<section id="included">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span class="sec-num">10</span> Everything Managed. Every Month.</div>
+    <h2 class="section-title reveal">Everything Managed<br>Every Month</h2>
+    <p class="lead reveal">This isn't a service package — it's an ongoing operating system for the agency's visibility. Below is the complete monthly scope, produced and distributed end to end on your behalf.</p>
+
+    <div class="card-grid wide" style="margin-top:clamp(32px,4vw,48px)">
+      <div class="card accent-card reveal">
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:18px;">
+          <div class="icon-chip round"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+          <h3 style="margin:0;font-size:clamp(1.3rem,2.4vw,1.6rem)">Strategy &amp; Capture</h3>
+        </div>
+        <ul class="tick-list">
+          <li>Monthly Strategy &amp; Content Calendar</li>
+          <li>Authority Blueprint</li>
+          <li>Knowledge Extraction</li>
+          <li><b>60–90 min</b> Recording Session</li>
+          <li>Future Podcast Planning</li>
+        </ul>
+      </div>
+
+      <div class="card accent-card reveal dly1">
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:18px;">
+          <div class="icon-chip round"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div>
+          <h3 style="margin:0;font-size:clamp(1.3rem,2.4vw,1.6rem)">Production</h3>
+        </div>
+        <ul class="tick-list">
+          <li>Professional Video &amp; Audio Production</li>
+          <li>Podcast Editing</li>
+          <li>Color Grading</li>
+          <li>Audio Mastering</li>
+          <li>Podcast Publishing</li>
+          <li><b>5</b> Talking-Head Reels</li>
+        </ul>
+      </div>
+
+      <div class="card accent-card reveal dly2">
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:18px;">
+          <div class="icon-chip round"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+          <h3 style="margin:0;font-size:clamp(1.3rem,2.4vw,1.6rem)">Content &amp; Copy</h3>
+        </div>
+        <ul class="tick-list">
+          <li><b>10</b> LinkedIn Posts</li>
+          <li><b>10</b> Facebook Posts</li>
+          <li><b>5</b> X Threads</li>
+          <li><b>4</b> Email Campaigns</li>
+          <li><b>4</b> SEO Blog Drafts</li>
+          <li>Static Ad Concepts &amp; Story Ideas</li>
+        </ul>
+      </div>
+
+      <div class="card accent-card reveal">
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:18px;">
+          <div class="icon-chip round"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20"/></svg></div>
+          <h3 style="margin:0;font-size:clamp(1.3rem,2.4vw,1.6rem)">Distribution &amp; Reporting</h3>
+        </div>
+        <ul class="tick-list">
+          <li>Publishing &amp; Distribution</li>
+          <li>Light Analytics Reporting</li>
+          <li>Fully Managed Execution</li>
+        </ul>
+      </div>
+
+      <div class="card accent-card reveal dly1">
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:18px;">
+          <div class="icon-chip round"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <h3 style="margin:0;font-size:clamp(1.3rem,2.4vw,1.6rem)">Local Authority</h3>
+        </div>
+        <ul class="tick-list">
+          <li>Google Business Profile Content</li>
+          <li>Local Search Visibility</li>
+          <li>Review Strategy &amp; Response</li>
+          <li>Ongoing Google Business Activity</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 11 THE 90-DAY JOURNEY ══ -->
+<div class="divider-block"><div class="wrap"><div class="divider"></div></div></div>
+<section id="timeline">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span class="sec-num">11</span> The 90-Day Journey</div>
+    <h2 class="section-title reveal">Three Months<br>One Rising Trajectory</h2>
+    <p class="lead reveal">The engagement is structured to build deliberately — establishing the system first, then expanding reach, then refining against real performance data.</p>
+
+    <div class="card-grid reveal" style="margin-top:clamp(32px,4vw,48px)">
+      <div class="card accent-card step">
+        <span class="s-lbl">Phase One</span>
+        <span class="s-n">M1</span>
+        <h3 style="font-size:clamp(1.4rem,2.6vw,1.8rem)">Capture · Build · Launch</h3>
+        <p>Record the first session, establish the system, and put the agency's first month of authority content into the world.</p>
+      </div>
+      <div class="card accent-card step">
+        <span class="s-lbl">Phase Two</span>
+        <span class="s-n">M2</span>
+        <h3 style="font-size:clamp(1.4rem,2.6vw,1.8rem)">Optimize · Expand · Grow</h3>
+        <p>Read the early signal, double down on what resonates, and widen distribution across channels.</p>
+      </div>
+      <div class="card accent-card step">
+        <span class="s-lbl">Phase Three</span>
+        <span class="s-n">M3</span>
+        <h3 style="font-size:clamp(1.4rem,2.6vw,1.8rem)">Refine · Measure · Scale</h3>
+        <p>Sharpen the system against 90 days of data and set the foundation for sustained, compounding presence.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ EXPECTED OUTCOMES ══ -->
+<div class="divider-block"><div class="wrap"><div class="divider"></div></div></div>
+<section id="outcomes">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span class="sec-num">12</span> Expected Outcomes</div>
+    <h2 class="section-title reveal">What Consistency<br>Makes Possible</h2>
+    <p class="lead reveal">The following are the outcomes this system is built to produce over time. They are directional objectives, not guarantees — each a natural result of publishing genuine expertise consistently.</p>
+
+    <div class="mini-grid reveal" style="margin-top:clamp(30px,4vw,44px)">
+      <div class="mini"><svg class="mi" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg><span>Increased Visibility Countywide</span></div>
+      <div class="mini"><svg class="mi" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 8 8 10 4.5-2 8-5 8-10V6z"/></svg><span>Strengthened Market Authority</span></div>
+      <div class="mini"><svg class="mi" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span>Searchable Asset Library</span></div>
+      <div class="mini"><svg class="mi" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Stronger Local &amp; Google Visibility</span></div>
+      <div class="mini"><svg class="mi" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg><span>Deeper Realtor Relationships</span></div>
+      <div class="mini"><svg class="mi" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Reinforced Market Trust</span></div>
+      <div class="mini"><svg class="mi" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>Consistent Brand Presence</span></div>
+      <div class="mini"><svg class="mi" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg><span>More Qualified Traffic</span></div>
+      <div class="mini"><svg class="mi" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg><span>Foundation For Acquisition</span></div>
+    </div>
+
+    <div class="disclaimer reveal">Directional objectives — illustrative, not guaranteed results.</div>
+  </div>
+</section>
+
+<!-- ══ 12 WHY DAILY GRIND MEDIA ══ -->
+<div class="divider-block"><div class="wrap"><div class="divider"></div></div></div>
+<section id="why-dgm">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span class="sec-num">13</span> Why Daily Grind Media</div>
+    <h2 class="section-title reveal">The Same Team<br>Continues The Work</h2>
+    <p class="lead reveal">Phase Two is not a handoff. The team that built the brand and the website is the team that carries the agency into visibility — no new agency, no relearning the business.</p>
+
+    <div class="cols two reveal" style="margin-top:clamp(32px,4vw,48px)">
+      <div>
+        <div class="micro" style="font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.24em;font-size:0.64rem;color:var(--copper);margin-bottom:14px;">What We Already Know</div>
+        <ul class="tick-list">
+          <li>We built the agency's <b>brand</b> from the ground up</li>
+          <li>We designed and developed the <b>website</b></li>
+          <li>We already understand the <b>business</b> and its model</li>
+          <li>We already understand the <b>target audience</b></li>
+          <li>The <b>same team</b> continues seamlessly into Phase Two</li>
+        </ul>
+      </div>
+      <div style="background:linear-gradient(120deg,rgba(187,114,90,0.08),transparent 60%);">
+        <div class="micro" style="font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.24em;font-size:0.64rem;color:var(--copper);margin-bottom:14px;">What That Means For You</div>
+        <ul class="tick-list">
+          <li>One strategy, end to end</li>
+          <li>One creative team</li>
+          <li>One point of contact</li>
+          <li>Consistent messaging across everything</li>
+          <li>No onboarding a new agency</li>
+          <li>No learning curve</li>
+          <li>No fragmented marketing</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="statement reveal" style="margin-top:clamp(30px,4vw,44px)">
+      <p>We're not starting over. We're building on the <span class="accent">foundation we've already created together.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 13 WHAT THIS REPLACES (VALUE FRAMING) ══ -->
+<div class="divider-block"><div class="wrap"><div class="divider"></div></div></div>
+<section id="replaces">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span class="sec-num">14</span> What This Replaces</div>
+    <h2 class="section-title reveal">One Engagement<br>Replaces Ten Vendors</h2>
+    <p class="lead reveal">Delivering this level of marketing normally means assembling — and coordinating — an entire roster of specialists. The Authority Growth Plan consolidates all of it into a single monthly engagement.</p>
+
+    <div class="replaces reveal">
+      <div class="r-item"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg><span>Professional Video Production</span></div>
+      <div class="r-item"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v4"/></svg><span>Podcast Production</span></div>
+      <div class="r-item"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg><span>Content Strategy</span></div>
+      <div class="r-item"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/></svg><span>Copywriting</span></div>
+      <div class="r-item"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span>SEO Content</span></div>
+      <div class="r-item"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span>Social Media Publishing</span></div>
+      <div class="r-item"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><span>Marketing Coordination</span></div>
+      <div class="r-item"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3zM18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5zM2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg><span>Creative Direction</span></div>
+      <div class="r-item"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><span>Publishing</span></div>
+      <div class="r-item"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 9l-5 5-3-3-4 4"/></svg><span>Analytics</span></div>
+    </div>
+
+    <div class="panel reveal" style="margin-top:clamp(28px,3.6vw,40px)">
+      <p style="font-size:clamp(1.05rem,1.8vw,1.2rem);line-height:1.6;color:var(--white);font-weight:300;">Instead of coordinating multiple vendors and freelancers, everything is managed through <strong style="color:var(--copper-light)">one strategy, one creative team, and one monthly conversation.</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 14 INVESTMENT ══ -->
+<div class="divider-block"><div class="wrap"><div class="divider"></div></div></div>
+<section id="investment">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span class="sec-num">15</span> Investment</div>
+    <h2 class="section-title reveal">Authority Growth<br>Plan</h2>
+    <p class="lead reveal">A single, transparent monthly investment for the complete, fully managed system — designed as a focused initial engagement rather than a one-off project.</p>
+
+    <div class="panel price-panel reveal" style="margin-top:clamp(34px,4.5vw,52px)">
+      <div class="price-tag">Recommended Initial Engagement</div>
+      <div class="price-fig"><span class="u">$</span>2,500</div>
+      <div class="price-per">Per Month · 3 Months</div>
+      <div class="price-chips">
+        <span class="chip">Fully Managed</span>
+        <span class="chip-out">Phase Two</span>
+      </div>
+    </div>
+
+    <div class="cols two reveal" style="margin-top:clamp(24px,3vw,34px)">
+      <div>
+        <div class="micro" style="font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.24em;font-size:0.64rem;color:var(--copper);margin-bottom:14px;">Why 90 Days</div>
+        <p style="font-size:clamp(0.98rem,1.5vw,1.08rem);line-height:1.74;color:#cfccc6;">Building authority isn't about creating one great piece of content — it's about showing up consistently. A 90-day engagement gives us enough time to <strong>establish momentum, gather meaningful performance data, refine the strategy, and begin producing compounding results.</strong> It is the shortest honest window in which a publishing system can prove itself.</p>
+      </div>
+      <div style="background:linear-gradient(120deg,rgba(187,114,90,0.08),transparent 60%);">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;">
+          <span class="chip">Existing Client Benefit</span>
+        </div>
+        <p style="font-size:clamp(0.98rem,1.5vw,1.08rem);line-height:1.74;color:#cfccc6;">As an existing Daily Grind Media client, <strong>preferred pricing is available for long-term engagements of three months or more.</strong> This allows us to plan production efficiently, maintain a consistent publishing cadence, and maximize long-term results together.</p>
+      </div>
+    </div>
+
+    <div class="disclaimer reveal">Investment figures are illustrative of the engagement scope and reviewed together as the partnership evolves.</div>
+  </div>
+</section>
+
+<!-- ══ 15 CLOSING ══ -->
+<div class="divider-block"><div class="wrap"><div class="divider"></div></div></div>
+<section id="close">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span class="sec-num">16</span> The Vision</div>
+    <h2 class="section-title reveal">A Place To Find You<br>A Reason To Look</h2>
+    <p class="lead reveal">The website gave Yoshizumi Insurance Agency a place for people to find you. The Authority Growth Plan gives people a reason to look for you.</p>
+
+    <div class="statement reveal" style="margin-top:clamp(34px,5vw,56px)">
+      <p>Our goal isn't simply to create content. Our goal is to make Yoshizumi Insurance Agency <span class="accent">the first name</span> San Diego homeowners and real estate professionals think of whenever an insurance question arises.</p>
+      <span class="attrib">Daily Grind Media · Phase Two</span>
+    </div>
+
+    <div class="cols reveal" style="margin-top:clamp(34px,4.5vw,52px)">
+      <div>
+        <div class="micro" style="font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.24em;font-size:0.62rem;color:var(--copper);margin-bottom:10px;">Phase One</div>
+        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(1.4rem,2.8vw,1.9rem);color:var(--white);text-transform:uppercase;margin-bottom:8px;">The Foundation</h3>
+        <p style="font-size:0.92rem;line-height:1.6;">The brand and website established the agency's digital foundation — a destination worthy of the expertise behind it.</p>
+      </div>
+      <div>
+        <div class="micro" style="font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.24em;font-size:0.62rem;color:var(--copper);margin-bottom:10px;">Phase Two</div>
+        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(1.4rem,2.8vw,1.9rem);color:var(--white);text-transform:uppercase;margin-bottom:8px;">The Visibility</h3>
+        <p style="font-size:0.92rem;line-height:1.6;">The Authority Growth Plan builds consistent visibility — turning quiet expertise into a presence the whole market can see.</p>
+      </div>
+      <div style="background:linear-gradient(120deg,rgba(187,114,90,0.10),transparent 60%);">
+        <div class="micro" style="font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.24em;font-size:0.62rem;color:var(--copper);margin-bottom:10px;">What It Becomes</div>
+        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(1.4rem,2.8vw,1.9rem);color:var(--copper-light);text-transform:uppercase;margin-bottom:8px;">The Platform</h3>
+        <p style="font-size:0.92rem;line-height:1.6;">Over time this evolves into a complete authority platform — one that keeps compounding, month after month, year after year.</p>
+      </div>
+    </div>
+
+    <p class="body-copy reveal" style="margin-left:auto;margin-right:auto;text-align:center;max-width:62ch;margin-top:clamp(30px,4vw,44px);">The expertise is already there. The credibility is already earned. What follows is the system that puts it in front of the people looking for it — consistently, for as long as we build together. This isn't the end of a proposal. It's the beginning of the next chapter of a partnership — one where Daily Grind Media isn't a vendor you hired, but the strategic partner growing alongside you.</p>
+
+    <div class="chain reveal" style="margin-top:clamp(40px,5vw,64px)">
+      <span class="item">Brand</span>
+      <span class="arrow">→</span>
+      <span class="item">Website</span>
+      <span class="arrow">→</span>
+      <span class="item">Visibility</span>
+      <span class="arrow">→</span>
+      <span class="item">Authority</span>
+      <span class="arrow">→</span>
+      <span class="item final">Lasting Growth</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="wrap">
+    <div class="lockup reveal">
+      <div class="lockup-mark"><span></span><span></span><span></span><span></span></div>
+      <div class="lockup-name">Daily Grind Media</div>
+    </div>
+    <div class="footer-mark reveal">Turning Expertise<br>Into Visibility</div>
+    <div class="footer-tag reveal">The website was the beginning. This is the system that brings it to life.</div>
+    <div class="footer-meta reveal">Prepared exclusively for Yoshizumi Insurance Agency · Confidential · Phase Two</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in');});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.12,rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e);});
+})();
+</script>
+</body>
+</html>
